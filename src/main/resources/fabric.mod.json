@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "bow-mechanics",
+  "version": "${version}",
+
+  "name": "Bow Mechanics",
+  "description": "Changes how bows fire to more of an rpg-like experience. Made for Slimes Resurgence.",
+
+  "authors": [
+    "EldarGods"
+  ],
+
+  "contact": {
+    "homepage": "https://www.curseforge.com/members/eldargods/projects"
+  },
+
+  "license": "MIT",
+  "icon": "assets/bow-mechanics/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "net.eldargods.bowmechanics.client.BowMechanicsDataGenerator"
+    ],
+    "client": [
+      "net.eldargods.bowmechanics.client.BowMechanicsClient"
+    ],
+    "main": [
+      "net.eldargods.bowmechanics.BowMechanics"
+    ]
+  },
+  "mixins": [
+    "bow-mechanics.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "slimesapi": "*"
+  }
+}
